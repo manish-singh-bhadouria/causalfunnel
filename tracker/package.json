@@ -1,0 +1,14 @@
+{
+  "name": "analytics-tracker-sdk",
+  "version": "1.0.0",
+  "description": "Lightweight client-side analytics tracking SDK",
+  "main": "dist/analytics-tracker.js",
+  "module": "src/index.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w"
+  },
+  "keywords": ["analytics", "tracking", "sdk"],
+  "author": "",
+  "license": "MIT"
+}
